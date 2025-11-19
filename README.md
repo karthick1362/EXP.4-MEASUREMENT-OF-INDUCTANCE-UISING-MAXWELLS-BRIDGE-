@@ -45,4 +45,10 @@ STEP 8 : Click on   RESET  button to reset the webpage.
 
     R2 = minimum we will neglect it
 
-  ## Result: 
+## OUTPUT : 
+
+<img width="1039" height="489" alt="image" src="https://github.com/user-attachments/assets/61f5f9c3-063c-4145-88b9-d5567f6ec6c7" />
+
+## Result: 
+
+Thus the unknown Inductance using Maxwell’s Bridge has been measured.
